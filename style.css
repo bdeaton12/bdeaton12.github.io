@@ -49,24 +49,29 @@ a:focus-visible {
 .logo-band {
   background: #fff;
   border-bottom: 2px solid var(--gold);
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  display: block;
+  text-align: center;
   padding: 0.7rem 1rem;
 }
 
 .logo-band-link {
-  display: flex;
-  justify-content: center;
+  display: block;
+  width: 450px;
+  max-width: 90%;
+  margin: 0 auto;
   line-height: 0;
-  max-width: 90vw;
+}
+
+.logo-band-link picture {
+  display: block;
+  width: 100%;
 }
 
 .logo-band-link img {
-  height: 124px;
-  width: auto;
-  max-width: 90vw;
   display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
 }
 
 /* ---------- Nav ---------- */
@@ -381,8 +386,8 @@ p {
     padding: 0.45rem 0.75rem;
   }
 
-  .logo-band-link img {
-    height: 80px;
+  .logo-band-link {
+    width: 290px;
   }
 
   .brand-title {
