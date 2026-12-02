@@ -44,6 +44,31 @@ a:focus-visible {
   color: var(--gold);
 }
 
+
+/* ---------- Logo band ---------- */
+.logo-band {
+  background: #fff;
+  border-bottom: 2px solid var(--gold);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.7rem 1rem;
+}
+
+.logo-band-link {
+  display: flex;
+  justify-content: center;
+  line-height: 0;
+  max-width: 90vw;
+}
+
+.logo-band-link img {
+  height: 124px;
+  width: auto;
+  max-width: 90vw;
+  display: block;
+}
+
 /* ---------- Nav ---------- */
 .nav-bar {
   background: var(--navy);
@@ -51,7 +76,7 @@ a:focus-visible {
   position: sticky;
   top: 0;
   z-index: 100;
-  border-bottom: 3px solid var(--gold);
+  border-bottom: none;
 }
 
 .nav-inner {
@@ -76,17 +101,6 @@ a:focus-visible {
 .brand:hover,
 .brand:focus-visible {
   color: var(--white);
-}
-
-.logo {
-  height: 52px;
-  width: auto;
-  max-width: none;
-  display: block;
-  flex-shrink: 0;
-  background: var(--white);
-  padding: 3px 7px;
-  border-radius: 4px;
 }
 
 .brand-title {
@@ -363,9 +377,12 @@ p {
 
 /* ---------- Mobile ---------- */
 @media (max-width: 760px) {
-  .logo {
-    height: 40px;
-    padding: 2px 5px;
+  .logo-band {
+    padding: 0.45rem 0.75rem;
+  }
+
+  .logo-band-link img {
+    height: 80px;
   }
 
   .brand-title {
