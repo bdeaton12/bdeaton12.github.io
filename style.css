@@ -204,7 +204,7 @@ a:focus-visible {
 .banner .tagline {
   margin: 1.1rem 0 0;
   font-size: 1.05rem;
-  max-width: 38rem;
+  max-width: none;
   color: var(--white);
 }
 
