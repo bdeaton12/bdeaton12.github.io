@@ -118,3 +118,15 @@ th{
 background:var(--navy);
 color:white;
 }
+.logo img{
+    max-width:700px;
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+.logo{
+    display:flex;
+    justify-content:center;
+    margin-bottom:15px;
+}
