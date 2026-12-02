@@ -364,7 +364,7 @@ p {
 
 .form-frame.tall {
   min-height: 1200px;
-  height: 1400px;
+  height: 2000px;
 }
 
 /* ---------- Footer ---------- */
@@ -440,10 +440,13 @@ p {
     text-align: center;
   }
 
-  .form-frame,
-  .form-frame.tall {
+  .form-frame {
     min-height: 800px;
     height: 900px;
+  }
+  .form-frame.tall {
+    min-height: 1200px;
+    height: 2250px;
   }
 }
 
