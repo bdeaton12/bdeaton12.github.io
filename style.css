@@ -452,17 +452,17 @@ p {
   }
 }
 
-/* ---------- Mobile: pin logo band + nav ---------- */
+/* ---------- Pin logo band + nav (all screens) ---------- */
+body > header {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  z-index: 200;
+}
+body > header .nav-bar {
+  position: static;
+}
 @media (max-width: 760px) {
-  body > header {
-    position: -webkit-sticky;
-    position: sticky;
-    top: 0;
-    z-index: 200;
-  }
-  body > header .nav-bar {
-    position: static;
-  }
   body > header .logo-band {
     padding: 0.35rem 0.75rem;
   }
