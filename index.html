@@ -3,228 +3,87 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ECMEAUX | Louisiana ECMO Journal Club</title>
-
-<style>
-body{
-    margin:0;
-    font-family:Arial, Helvetica, sans-serif;
-    line-height:1.6;
-    color:#222;
-    background:#f8f9fa;
-}
-
-header{
-    background:#002B45;
-    color:white;
-    padding:60px 20px;
-    text-align:center;
-}
-
-header h1{
-    font-size:3rem;
-    margin:0;
-    letter-spacing:3px;
-}
-
-header p{
-    font-size:1.2rem;
-}
-
-nav{
-    background:#01456B;
-    padding:15px;
-    text-align:center;
-}
-
-nav a{
-    color:white;
-    text-decoration:none;
-    margin:0 15px;
-    font-weight:bold;
-}
-
-nav a:hover{
-    color:#D9B56D;
-}
-
-.container{
-    width:90%;
-    max-width:1000px;
-    margin:auto;
-    padding:30px 0;
-}
-
-.section{
-    background:white;
-    margin-bottom:25px;
-    padding:30px;
-    border-radius:10px;
-    box-shadow:0 2px 10px rgba(0,0,0,.08);
-}
-
-h2{
-    color:#01456B;
-}
-
-.hero-button{
-    display:inline-block;
-    margin:10px;
-    padding:12px 24px;
-    background:#D9B56D;
-    color:#002B45;
-    text-decoration:none;
-    border-radius:5px;
-    font-weight:bold;
-}
-
-table{
-    width:100%;
-    border-collapse:collapse;
-}
-
-th, td{
-    padding:12px;
-    border-bottom:1px solid #ddd;
-    text-align:left;
-}
-
-footer{
-    background:#002B45;
-    color:white;
-    text-align:center;
-    padding:30px;
-    margin-top:40px;
-}
-
-ul li{
-    margin-bottom:8px;
-}
-</style>
+<title>ECMEAUX | Louisiana ECMO & MCS Journal Club</title>
+<link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
 <header>
-    <h1>ECMEAUX</h1>
-    <p>Louisiana ECMO Journal Club</p>
+    <div class="logo">ECMEAUX</div>
+    <div class="subtitle">
+        Louisiana ECMO & Mechanical Circulatory Support Journal Club
+    </div>
 
-    <a class="hero-button" href="#schedule">Schedule</a>
-    <a class="hero-button" href="#articles">Articles</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="articles.html">Articles</a>
+        <a href="present.html">Present</a>
+        <a href="mailing-list.html">Mailing List</a>
+        <a href="contact.html">Contact</a>
+    </nav>
 </header>
 
-<nav>
-    <a href="#home">Home</a>
-    <a href="#schedule">Schedule</a>
-    <a href="#articles">Articles</a>
-    <a href="#present">Present</a>
-    <a href="#mailing">Mailing List</a>
-    <a href="#contact">Contact</a>
-</nav>
+<section class="hero">
+    <h1>Advancing ECMO & Shock Care Through Collaborative Learning</h1>
+
+    <p>
+        ECMEAUX is a Louisiana-based multidisciplinary journal club
+        dedicated to the review of ECMO, cardiogenic shock, mechanical
+        circulatory support, extracorporeal life support, and critical
+        care literature.
+    </p>
+
+    <a class="button" href="schedule.html">View Schedule</a>
+</section>
 
 <div class="container">
 
-<section id="home" class="section">
-    <h2>Home</h2>
+    <div class="card">
+        <h2>Our Mission</h2>
 
-    <p>
-        ECMEAUX is a Louisiana-based ECMO journal club dedicated to
-        multidisciplinary discussion, critical appraisal of the literature,
-        and advancement of extracorporeal life support and cardiogenic shock care.
-    </p>
+        <p>
+            ECMEAUX brings together intensivists, cardiologists,
+            cardiothoracic surgeons, advanced practice providers,
+            perfusionists, respiratory therapists, pharmacists,
+            nurses, and trainees to critically evaluate the evidence
+            guiding modern ECMO and shock care.
+        </p>
+    </div>
 
-    <p>
-        Physicians, advanced practice providers, nurses, perfusionists,
-        respiratory therapists, and trainees are welcome to participate.
-    </p>
-</section>
+    <div class="card">
+        <h2>Focus Areas</h2>
 
-<section id="schedule" class="section">
-    <h2>Schedule</h2>
+        <ul>
+            <li>VV ECMO</li>
+            <li>VA ECMO</li>
+            <li>Extracorporeal Life Support (ECLS)</li>
+            <li>Cardiogenic Shock</li>
+            <li>Mechanical Circulatory Support</li>
+            <li>ECPR</li>
+            <li>Critical Care Echocardiography</li>
+        </ul>
+    </div>
 
-    <table>
-        <tr>
-            <th>Date</th>
-            <th>Topic</th>
-            <th>Presenter</th>
-        </tr>
+    <div class="card">
+        <h2>Quick Access</h2>
 
-        <tr>
-            <td>TBD</td>
-            <td>ECLS-SHOCK</td>
-            <td>Ben Deaton</td>
-        </tr>
+        <p>
+            Access upcoming journal clubs, browse landmark articles,
+            volunteer to present, or join the ECMEAUX mailing list.
+        </p>
 
-        <tr>
-            <td>TBD</td>
-            <td>DanGer Shock</td>
-            <td>TBD</td>
-        </tr>
-
-        <tr>
-            <td>TBD</td>
-            <td>ECMO Weaning Strategies</td>
-            <td>TBD</td>
-        </tr>
-    </table>
-</section>
-
-<section id="articles" class="section">
-    <h2>Articles</h2>
-
-    <ul>
-        <li>EOLIA</li>
-        <li>CESAR</li>
-        <li>ECLS-SHOCK</li>
-        <li>DanGer Shock</li>
-        <li>ECMO Anticoagulation Literature</li>
-        <li>ECPR Studies</li>
-    </ul>
-</section>
-
-<section id="present" class="section">
-    <h2>Present</h2>
-
-    <p>
-        Interested in presenting at ECMEAUX?
-    </p>
-
-    <ul>
-        <li>Select an article or topic.</li>
-        <li>Notify organizers of your interest.</li>
-        <li>Prepare a concise evidence-focused review.</li>
-        <li>Encourage audience discussion.</li>
-    </ul>
-</section>
-
-<section id="mailing" class="section">
-    <h2>Mailing List</h2>
-
-    <p>
-        Mailing list registration coming soon.
-    </p>
-
-    <p>
-        Future sign-up form will appear here.
-    </p>
-</section>
-
-<section id="contact" class="section">
-    <h2>Contact</h2>
-
-    <p>
-        Collaboration opportunities, presentation requests, and questions are welcome.
-    </p>
-
-    <p>
-        Contact information coming soon.
-    </p>
-</section>
+        <p>
+            <a class="button" href="articles.html">Articles</a>
+            <a class="button" href="present.html">Present</a>
+        </p>
+    </div>
 
 </div>
 
 <footer>
-    © 2026 ECMEAUX | Louisiana ECMO Journal Club
+    © 2026 ECMEAUX | Louisiana ECMO & Mechanical Circulatory Support Journal Club
 </footer>
 
 </body>
