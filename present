@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Present | ECMEAUX</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ECMEAUX</div>
+
+    <div class="subtitle">
+        Louisiana ECMO, C-Shock & MCS Journal Club
+    </div>
+
+    <div style="margin-top:8px;color:#D9B56D;">
+        Evidence. Hemodynamics. Support.
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="articles.html">Articles</a>
+        <a href="present.html">Present</a>
+        <a href="mailing-list.html">Mailing List</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Present at ECMEAUX</h1>
+
+    <p>
+        Share evidence, clinical experience, and new ideas with
+        the ECMO, shock, and MCS community.
+    </p>
+</section>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Who Can Present?</h2>
+
+<p>
+ECMEAUX welcomes presentations from physicians,
+advanced practice providers, perfusionists,
+respiratory therapists, pharmacists, nurses,
+and trainees.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Suggested Topics</h2>
+
+<ul>
+<li>ECMO trials</li>
+<li>Cardiogenic shock literature</li>
+<li>Impella and temporary MCS</li>
+<li>ECPR</li>
+<li>Critical care echocardiography</li>
+<li>Shock team development</li>
+<li>Hemodynamic monitoring</li>
+<li>Cannulation and ECMO complications</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Presentation Format</h2>
+
+<ul>
+<li>10–20 minute presentation</li>
+<li>Critical appraisal encouraged</li>
+<li>Highlight strengths and limitations</li>
+<li>Promote discussion and debate</li>
+<li>Include clinical application</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Presenter Resources</h2>
+
+<p>
+Slide template and presentation resources
+will be available here soon.
+</p>
+
+<a class="button" href="contact.html">
+Contact Organizers
+</a>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 ECMEAUX | Louisiana ECMO, C-Shock & MCS Journal Club
+</footer>
+
+</body>
+</html>
