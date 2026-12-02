@@ -484,3 +484,9 @@ body > header .nav-bar {
 @media (max-width: 760px) {
   .form-frame.mailing { min-height: 1200px; height: 1550px; }
 }
+
+/* Contact MS form: fit whole form */
+.form-frame.contact { min-height: 1200px; height: 1550px; }
+@media (max-width: 760px) {
+  .form-frame.contact { min-height: 1200px; height: 1700px; }
+}
