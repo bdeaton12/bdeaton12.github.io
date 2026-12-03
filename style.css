@@ -56,7 +56,7 @@ a:focus-visible {
 
 .logo-band-link {
   display: block;
-  width: 398px;
+  width: 419px;
   max-width: 90%;
   margin: 0 auto;
   line-height: 0;
@@ -388,7 +388,7 @@ p {
   }
 
   .logo-band-link {
-    width: 256px;
+    width: 270px;
   }
 
   .brand-title {
@@ -473,7 +473,7 @@ body > header .nav-bar {
     padding: 0.35rem 0.75rem;
   }
   body > header .logo-band-link {
-    max-width: 66.5% !important;
+    max-width: 70% !important;
   }
   body > header .site-nav {
     max-height: 60vh;
